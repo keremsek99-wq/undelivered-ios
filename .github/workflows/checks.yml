@@ -1,0 +1,30 @@
+name: checks
+
+# Letter pack validation (Linux, cheap). Every letter must have exactly one way to split
+# its 16 cards into its 4 groups, given the declared near-misses ("alsoFits").
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  letters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validator catches what it should
+        run: python pipeline/check_letters.py --selftest
+      - name: Validate bundled letters
+        run: python pipeline/check_letters.py

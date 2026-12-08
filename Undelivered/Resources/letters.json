@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "letters": [
+    {
+      "id": "c1-01",
+      "chapter": 1,
+      "number": 1,
+      "from": "Elsie",
+      "to": "Tom",
+      "date": "June 1979",
+      "greeting": "Dear Tom,",
+      "closing": "Write soon. — E.",
+      "delivery": "Tom Hale left the harbour cottage long ago, so the letter goes back to its sender. Elsie Marsh, 68, opens it on her doorstep. \"I was twenty-one,\" she says. \"I thought he'd stopped writing.\"",
+      "groups": [
+        { "id": "dances", "title": "Dances", "tier": 1,
+          "cards": ["WALTZ", "TANGO", "JIVE", "FOXTROT"],
+          "line": "I still hear the band from the harbour dance when I close my eyes." },
+        { "id": "fish", "title": "Fish", "tier": 1,
+          "cards": ["COD", "HADDOCK", "MACKEREL", "HERRING"],
+          "line": "The boats came back full of mackerel today. I looked for yours anyway." },
+        { "id": "weather", "title": "Weather", "tier": 1,
+          "cards": ["RAIN", "FOG", "GALE", "DRIZZLE"],
+          "line": "The fog hasn't lifted for three days." },
+        { "id": "beach", "title": "On the beach", "tier": 1,
+          "cards": ["SAND", "GULL", "TIDE", "SHELL"],
+          "line": "I left a shell on our rock at the north beach." }
+      ]
+    },
+    {
+      "id": "c1-06",
+      "chapter": 1,
+      "number": 6,
+      "from": "Tom",
+      "to": "Elsie",
+      "date": "August 1979",
+      "greeting": "Dear Elsie,",
+      "closing": "Tell your mum I said hello. — T.",
+      "delivery": "This one finds Elsie at home. She sits down on the step to read it. \"He wrote,\" she says. \"All that time, he wrote.\"",
+      "groups": [
+        { "id": "ship", "title": "Parts of a ship", "tier": 2,
+          "cards": ["HULL", "MAST", "KEEL", "BOW"],
+          "line": "The boat creaks all night. I count the beams instead of sheep." },
+        { "id": "cards", "title": "Card games", "tier": 2,
+          "cards": ["SNAP", "RUMMY", "POKER", "BRIDGE"],
+          "line": "The lads play rummy till dawn. I lose on purpose so they let me sleep." },
+        { "id": "house", "title": "___HOUSE", "tier": 3,
+          "cards": ["LIGHT", "GREEN", "WARE", "DOG"],
+          "line": "On clear nights I can see a lighthouse. I pretend it's your window." },
+        { "id": "blues", "title": "Shades of blue", "tier": 1,
+          "cards": ["NAVY", "COBALT", "SAPPHIRE", "AZURE"],
+          "line": "The sea up here isn't blue like ours. Nothing is." }
+      ],
+      "alsoFits": {
+        "BRIDGE": ["ship"],
+        "GREEN": ["blues"]
+      }
+    },
+    {
+      "id": "c1-14",
+      "chapter": 1,
+      "number": 14,
+      "from": "Arthur",
+      "to": "Bill",
+      "date": "September 1979",
+      "greeting": "Bill,",
+      "closing": "The ovens are cold. Come home. — A.",
+      "delivery": "Bill Penrose lives with his daughter in Bristol now. His grandson Sam reads the letter outside the shuttered bakery, and calls his grandad before he reaches the end.",
+      "groups": [
+        { "id": "breads", "title": "Breads", "tier": 1,
+          "cards": ["BRIOCHE", "RYE", "BAGEL", "PITA"],
+          "line": "I baked the rye the way Dad did. It never comes out right without you." },
+        { "id": "estate", "title": "Wills and property", "tier": 2,
+          "cards": ["WILL", "DEED", "ESTATE", "TRUST"],
+          "line": "The solicitor says the deed is in both our names. I never wanted half of anything." },
+        { "id": "short", "title": "SHORT ___", "tier": 3,
+          "cards": ["TEMPER", "CAKE", "HAND", "CHANGE"],
+          "line": "I was short with you. I know that." },
+        { "id": "animals", "title": "Hidden animals", "tier": 4,
+          "cards": ["COWARD", "SCATHING", "DESPERATE", "ARROGANT"],
+          "line": "I called you a coward in front of Mum. I was the coward." }
+      ],
+      "alsoFits": {
+        "CAKE": ["breads"]
+      }
+    },
+    {
+      "id": "c2-01",
+      "chapter": 2,
+      "number": 1,
+      "from": "Elsie",
+      "to": "Tom",
+      "date": "December 1979",
+      "greeting": "Tom,",
+      "closing": "If you don't write by Christmas, I'll understand. — E.",
+      "delivery": "Elsie reads her last letter to Tom and goes quiet. Then she hands it back to you. \"Find him,\" she says. \"Give it to him yourself.\"",
+      "groups": [
+        { "id": "xmas", "title": "Christmas decorations", "tier": 1,
+          "cards": ["HOLLY", "TINSEL", "STOCKING", "CRACKER"],
+          "line": "Mum put the tinsel up early to cheer me up. It hasn't." },
+        { "id": "ring", "title": "Things that ring", "tier": 2,
+          "cards": ["BELL", "PHONE", "ALARM", "EARS"],
+          "line": "Every time the phone rings, I run." },
+        { "id": "box", "title": "___BOX", "tier": 3,
+          "cards": ["POST", "JUKE", "SHOE", "MATCH"],
+          "line": "I've checked the postbox every morning since August." },
+        { "id": "gems", "title": "Gemstones", "tier": 1,
+          "cards": ["RUBY", "PEARL", "OPAL", "GARNET"],
+          "line": "I still wear the little garnet ring. I haven't told anyone what it means." }
+      ],
+      "alsoFits": {
+        "BELL": ["xmas"],
+        "PHONE": ["box"]
+      },
+      "blots": [
+        { "card": "PEARL", "mask": "P__RL", "clearedBy": "box" },
+        { "card": "OPAL", "mask": "_P_L", "clearedBy": "box" }
+      ]
+    }
+  ]
+}
