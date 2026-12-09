@@ -15,7 +15,8 @@ Working name. Concept, example letters and the go/no-go gate (05.01.2027) live i
 | `Undelivered/Services/` | TelemetryDeck analytics (off until an app id is set) |
 | `Undelivered/Resources/letters.json` | The letters, in play order |
 | `UndeliveredTests/` | Rules, saved runs, every bundled letter plays through and has one split |
-| `pipeline/check_letters.py` | Letter checker (runs in `checks.yml` on Linux) |
+| `pipeline/check_letters.py` | Letter checker: exactly one split (runs in `checks.yml` on Linux) |
+| `pipeline/audit_letters.py` | Flags near-misses nobody declared in pattern and hidden-word groups |
 
 ## Rules
 
@@ -34,6 +35,7 @@ cards: the other groups a fair player could argue for.
 ```
 python3 pipeline/check_letters.py            # every letter must have exactly one split
 python3 pipeline/check_letters.py --selftest # the checker must reject five broken letters
+python3 pipeline/audit_letters.py           # hunts near-misses nobody declared (pip install english-words)
 ```
 
 The checker counts every way to place the cards (each card in its own group or an `alsoFits`
@@ -60,7 +62,7 @@ Bundle id `com.keremsekerci.undelivered` and the App Store Connect record
 ## Not in this build
 
 No ads, no purchases, no Game Center: monetization waits for the 05.01.2027 gate.
-Still to come: the rest of chapter 1 (20 letters), the daily postcard, the Larkhaven map.
+Letters: chapter 1 complete (20), chapter 2 letter 1. Still to come: the daily postcard, the Larkhaven map.
 Analytics: TelemetryDeck app "Undelivered" (`TELEMETRYDECK_APP_ID` in `project.yml`); off in CI and tests.
 
 ## License

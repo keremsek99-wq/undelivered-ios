@@ -143,7 +143,10 @@ def check_pack(pack):
 
 def selftest(pack):
     """Each broken copy must fail; the real pack must pass."""
-    base = pack["letters"][1]  # c1-06: has near-misses
+    letters = pack["letters"]
+    by_id = {l["id"]: l for l in letters}
+    base = by_id["c1-06"]  # has near-misses: BRIDGE, GREEN
+    with_blots = next(l for l in letters if l.get("blots"))
     cases = []
 
     # GREEN and NAVY can swap places: GREEN in "blues", NAVY as NAVYHOUSE -> a second split.
@@ -155,12 +158,13 @@ def selftest(pack):
     dup["groups"][0]["cards"][0] = "SNAP"
     cases.append(("card used twice", dup))
 
-    early = copy.deepcopy(pack["letters"][0])
+    early = copy.deepcopy(by_id["c1-01"])
     early["alsoFits"] = {"GULL": ["fish"]}
     cases.append(("near-miss in letter 1", early))
 
-    bad_blot = copy.deepcopy(pack["letters"][3])
-    bad_blot["blots"][0]["clearedBy"] = "gems"
+    bad_blot = copy.deepcopy(with_blots)
+    blot = bad_blot["blots"][0]
+    blot["clearedBy"] = next(g["id"] for g in bad_blot["groups"] if blot["card"] in g["cards"])
     cases.append(("blot cleared by its own group", bad_blot))
 
     long_line = copy.deepcopy(base)

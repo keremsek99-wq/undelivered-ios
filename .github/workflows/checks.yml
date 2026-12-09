@@ -28,3 +28,7 @@ jobs:
         run: python pipeline/check_letters.py --selftest
       - name: Validate bundled letters
         run: python pipeline/check_letters.py
+      - name: Look for undeclared near-misses
+        run: |
+          pip install --quiet english-words
+          python pipeline/audit_letters.py
