@@ -53,14 +53,15 @@ Debug launch arguments: `-seedState empty|sample`,
 
 CI (`build.yml`) builds, runs the unit tests and pushes simulator screenshots to the
 `ci-screenshots` branch. `checks.yml` validates the letters. `testflight.yml` uploads a build once
-the bundle id `com.keremsekerci.undelivered`, its App Store Connect record and the secrets
-`ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8` exist (same setup as Purl).
+the repo secrets `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8` exist (same values as Purl).
+Bundle id `com.keremsekerci.undelivered` and the App Store Connect record
+"Undelivered: Word Puzzle" (SKU `undelivered-ios`) are registered.
 
 ## Not in this build
 
 No ads, no purchases, no Game Center: monetization waits for the 05.01.2027 gate.
 Still to come: the rest of chapter 1 (20 letters), the daily postcard, the Larkhaven map.
-Analytics stay off until `TELEMETRYDECK_APP_ID` is set in `project.yml`.
+Analytics: TelemetryDeck app "Undelivered" (`TELEMETRYDECK_APP_ID` in `project.yml`); off in CI and tests.
 
 ## License
 

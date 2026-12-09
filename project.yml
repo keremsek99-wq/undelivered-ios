@@ -43,9 +43,8 @@ targets:
         TARGETED_DEVICE_FAMILY: "1"
         ENABLE_TESTABILITY: YES
         ENABLE_DEBUG_DYLIB: NO
-        # TelemetryDeck app id (anonymous analytics). Empty = analytics off.
-        # Needs its own app in the TelemetryDeck org before the TestFlight round that feeds the gate.
-        TELEMETRYDECK_APP_ID: ""
+        # TelemetryDeck app id (anonymous analytics, org com.keremsekerci). Empty = analytics off.
+        TELEMETRYDECK_APP_ID: 15FFAA49-B918-4806-A674-A5E7AC183906
   UndeliveredTests:
     type: bundle.unit-test
     platform: iOS
