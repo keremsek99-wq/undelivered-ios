@@ -31,7 +31,8 @@ struct DeliveredView: View {
                                     .rotationEffect(.degrees(-12))
                                     .scaleEffect(stamped ? 1 : 1.8)
                                     .opacity(stamped ? 1 : 0)
-                                    .offset(x: 8, y: -26)
+                                    // Sits on the header row and the paper's edge, clear of the text.
+                                    .offset(x: 10, y: -74)
                             }
                         VStack(alignment: .leading, spacing: 8) {
                             Text("LARKHAVEN, 2026")
@@ -56,7 +57,7 @@ struct DeliveredView: View {
                         .padding(.top, 4)
                     }
                     .padding(.horizontal, 20)
-                    .padding(.top, 36)
+                    .padding(.top, 52)
                     .padding(.bottom, 24)
                 }
             }
